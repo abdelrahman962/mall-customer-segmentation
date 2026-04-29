@@ -29,10 +29,3 @@ Run the clustering script from the project root:
 ```bash
 python Clustering.py
 ```
-
-## Notes
-- Adjust parameters inside `Clustering.py` (e.g., number of clusters) as needed.
-- If you want, I can add a `requirements.txt` and a short example output image file.
-
-## License
-Choose a license for the project (e.g., MIT) — none included by default.
